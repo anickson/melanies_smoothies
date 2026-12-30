@@ -1,3 +1,4 @@
 snowflake-snowpark-python
+snowflake.snowpark.functions
 streamlit
 requests
